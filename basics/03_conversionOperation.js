@@ -23,6 +23,28 @@
 
 
 
-let number = 50
-let StringNumber= String(number)
-console.log(typeof StringNumber)
+// let number = 50
+// let StringNumber= String(number)
+// console.log(typeof StringNumber)
+
+
+
+
+// ************* operation conversion **************
+
+
+// let value = 3 
+// let negValue = -value
+// console.log(negValue)
+
+
+// console.log(2+2)
+// console.log(2-2)
+// console.log(2*2)
+// console.log(2/2)
+// console.log(5%3)
+
+let str1 = "hello"
+let str2 = " world"
+let str3 = str1 + str2
+console.log(str3)
