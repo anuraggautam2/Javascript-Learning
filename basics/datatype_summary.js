@@ -26,3 +26,12 @@ const myFunction = function(){
 console.log(typeof null)
 // object
 console.log(typeof myFunction)
+
+
+
+
+
+// +++++++++++++++++++++++++++++++++++++++++++++++++
+
+// stack (Primitives) , heap (Non-Primitives)
+ 
