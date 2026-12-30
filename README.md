@@ -9,3 +9,8 @@ its just a learning journey in github for my portfolio
 I completed basics 01 in 7-8 days so 
 from 02_basics I count it as Day first
  # day 1     (27/12/2026)
+ # day 2     (28/12/2026)
+ # day 3     (29/12/2026)
+ # day 4     (30/12/2026)
+ 
+ 
